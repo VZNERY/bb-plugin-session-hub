@@ -1,21 +1,13 @@
-Keep a todo list beside the work it belongs to, in the sidebar and in
-your agent threads.
+Browse existing agent sessions across your connected BB machines and resume them in BB.
 
-## What you get
+## What you can do
 
-- An **Example todos** page in the left sidebar that adds, completes, and
-  removes todos.
-- A `bb session-hub` command that does the same from a terminal.
-- Live updates, so a change made in one place reaches every open page at once.
+- Open **Session Hub** in the sidebar and choose a machine and an agent.
+- Browse sessions from Claude Code, Codex, Hermes, Grok, and Pi where the corresponding agent and integration are available.
+- Choose **Continue** to open a resumable session in BB on the machine that owns it. This resumes the existing agent session rather than moving it to another machine.
 
-## How it works
+## Requirements
 
-The todos live in this plugin's own storage on the BB server, one list per
-installation. Nothing leaves the machine, and the plugin needs no account, API
-key, or external service.
+The source machine must be connected and have the relevant agent runtime and credentials configured. Session discovery and native resume depend on the agent's capabilities.
 
-## For agents
-
-The bundled skill tells an agent to read the list with `bb session-hub list`, add
-one todo at a time with `bb session-hub add`, and close finished work with
-`bb session-hub done`.
+From the terminal, use `bb session-hub list` to browse resumable sessions, or `bb session-hub --help` for the available commands.
